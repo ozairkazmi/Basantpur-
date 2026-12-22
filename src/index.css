@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --cc-paper: rgba(244, 236, 222, 0.94);
+  --cc-paper-solid: #f4ecde;
+  --cc-ink: #241b24;
+  --cc-ink-soft: rgba(36, 27, 36, 0.68);
+  --cc-border: rgba(36, 27, 36, 0.22);
+  --cc-accent: #c94e2c;
+  --cc-accent-ink: #fffaf2;
+  --cc-gold: #c7942e;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #231a26;
+  color: var(--cc-ink);
+  font-family: "Mukta", "Baloo 2", system-ui, -apple-system, sans-serif;
+  user-select: none;
+  touch-action: none;
+}
+
+.cc-display {
+  font-family: "Rozha One", "Yatra One", Georgia, serif;
+}
+
+.cc-heading {
+  font-family: "Baloo 2", "Mukta", system-ui, sans-serif;
+}
+
+.cc-scroll::-webkit-scrollbar {
+  height: 4px;
+  width: 4px;
+}
+
+.cc-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cc-scroll::-webkit-scrollbar-thumb {
+  background: rgba(36, 27, 36, 0.24);
+  border-radius: 999px;
+}

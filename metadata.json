@@ -1,0 +1,6 @@
+{
+  "name": "BASANTPUR — INDIA",
+  "description": "Shared multiplayer 3D open-world Indian city of Basantpur with public rooms, third-person exploration, and drivable auto-rickshaws, passenger tempos, taxis, and motorcycles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
